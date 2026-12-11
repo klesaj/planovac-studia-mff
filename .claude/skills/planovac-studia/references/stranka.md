@@ -85,3 +85,9 @@ Stránka je česky, věcně, bez marketingového tónu. Barvy skupin předmětů
 pro světlé i tmavé téma; **každou novou barvu definuj v obou**, jinak se
 v jednom z nich ztratí. Data se nesmí zobrazovat jako jistota, když jistá nejsou:
 předběžný rozvrh, chybějící lístek nebo nezjištěná docházka se píšou jako takové.
+
+## Testing interactive pages (Artifact)
+
+- A published Artifact runs in a sandboxed iframe, where `confirm()`, `prompt()` and `alert()` are **silenced** (they return false/null). A button that asks through them silently does nothing. Use a double-click confirmation on the button and a message in a page element instead.
+- `node --check` on the extracted `<script>` is not enough: it passes even when the template is missing a JS block altogether (this is how a missing `{BUILDER}` in the f-string was caught).
+- Write a smoke test in jsdom (`npm i jsdom` into the scratchpad): click through the modes and buttons programmatically and watch the console for `jsdomError`.

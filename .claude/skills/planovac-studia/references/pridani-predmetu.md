@@ -88,3 +88,7 @@ doporučených předmětů a kontrola pokrytí je k ničemu.
 Když předmět zamítáš, **zapiš ho stejně** — s vrstvou `X` a důvodem v poznámce.
 Kandidát, který v `predmety.csv` není, je neviditelný: nezobrazí se na stránce,
 nestáhne se mu anketa, a za půl roku ho nikdo nedohledá.
+
+## Poznámka k předmětu se píše ze sylabu, ne z názvu
+
+Než předmět doporučíš nebo zamítneš podle poznámky v `predmety.csv`, přečti jeho anotaci a sylabus v `data/anotace.csv`. Případ NMAI060: podle názvu „kombinatorika“, ve skutečnosti Markovovy řetězce a fronty.
